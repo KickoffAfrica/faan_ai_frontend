@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { Menu, PanelLeft, SquarePen } from "lucide-react";
+import Link from "next/link";
+import { Home, Menu, PanelLeft, SquarePen } from "lucide-react";
 import Logo from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -56,6 +57,11 @@ export function ChatHeader({ title, sidebarOpen, onOpenSidebar, onNewChat }: Cha
         </div>
 
         <div className="flex shrink-0 items-center gap-2">
+          <Button variant="ghost" size="icon-sm" className="shrink-0 rounded-full text-muted-foreground" asChild>
+            <Link href="/" aria-label="Back to PExHub">
+              <Home className="size-4" />
+            </Link>
+          </Button>
           <ThemeToggle isMobile />
           <Image
             src="/servicom_logo.svg"

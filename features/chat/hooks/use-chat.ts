@@ -39,7 +39,7 @@ interface LiveExchange {
 }
 
 function conversationIdFromPath(pathname: string | null): string | null {
-  const match = pathname?.match(/^\/c\/([^/]+)\/?$/);
+  const match = pathname?.match(/^\/chat\/([^/]+)\/?$/);
   return match ? decodeURIComponent(match[1]) : null;
 }
 
@@ -121,7 +121,7 @@ export function useChat() {
     }
     conversationStore.remove(activeId);
     toast.error("That conversation is no longer available.");
-    router.replace("/");
+    router.replace("/chat");
   }, [activeId, conversationQuery.error, router]);
 
   const clearStopTimer = () => {
@@ -196,7 +196,7 @@ export function useChat() {
               updatedAt: Date.now(),
             });
             updateLive((prev) => (prev ? { ...prev, conversationId: createdId } : prev));
-            router.push(`/c/${createdId}`);
+            router.push(`/chat/${createdId}`);
           },
           onChunk: (chunk) => {
             streamed += chunk;
@@ -307,14 +307,14 @@ export function useChat() {
 
   const newChat = useCallback(() => {
     abortInFlight();
-    if (pathname !== "/") router.push("/");
+    if (pathname !== "/chat") router.push("/chat");
   }, [abortInFlight, pathname, router]);
 
   const selectConversation = useCallback(
     (id: string) => {
       if (id === activeId) return;
       abortInFlight();
-      router.push(`/c/${id}`);
+      router.push(`/chat/${id}`);
     },
     [abortInFlight, activeId, router]
   );
@@ -325,7 +325,7 @@ export function useChat() {
       await deleteConversationRequest(id);
       conversationStore.remove(id);
       queryClient.removeQueries({ queryKey: conversationKey(id) });
-      if (id === activeId) router.push("/");
+      if (id === activeId) router.push("/chat");
     },
     [abortInFlight, activeId, queryClient, router]
   );

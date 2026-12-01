@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Manrope } from "next/font/google";
+import { Geist, Geist_Mono, Manrope, Poppins } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { QueryProvider } from "@/providers/query-provider";
 import { Toaster } from "@/components/ui/sonner";
@@ -20,9 +20,15 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
+const poppins = Poppins({
+  variable: "--font-poppins",
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "PExHub AI Assistant",
-  description: "Get instant answers to your questions about the Nigerian Airport",
+  title: "FAAN || PEXHUB SUPPORT",
+  description: "Get instant answers to your questions about FAAN's PEXHUB Support",
 };
 
 export default function RootLayout({
@@ -33,7 +39,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={` ${manrope.variable} antialiased`}
+        className={`${manrope.variable} ${poppins.variable} antialiased`}
       >
         <QueryProvider>
           <ThemeProvider
