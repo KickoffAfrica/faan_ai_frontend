@@ -21,7 +21,7 @@ export function ChatInput({
   onStop,
   isStreaming = false,
   disabled = false,
-  placeholder = "+ Ask FAAN Assistant...",
+  placeholder = "+ Ask FAAN Assist...",
   autoFocus = false,
   className,
 }: ChatInputProps) {
