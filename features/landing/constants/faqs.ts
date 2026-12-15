@@ -23,7 +23,7 @@ export const faqs: FAQ[] = [
   {
     id: "chat-with-representative",
     question: "How do I chat with a FAAN representative?",
-    answer: "Click Chat With Us. You will be redirected to the official FAAN WhatsApp support bot for real-time assistance.",
+    answer: "Use FAAN Assist on the home screen for instant AI answers about airport services. For WhatsApp support, tap Chat With Us. You can also call the FAAN call centre or email customerservice@faan.gov.ng.",
   },
   {
     id: "call-for-support",

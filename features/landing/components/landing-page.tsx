@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
-import { MessageCircle } from "lucide-react";
 import { AppHeader } from "./app-header";
 import { SupportOptions } from "./support-options";
 import { AirportSelect } from "./airport-select";
@@ -130,19 +128,6 @@ export function LandingPage() {
         {/* Content */}
         <div className="relative z-10">
           {renderView()}
-        </div>
-      </div>
-
-      <div className="pointer-events-none fixed inset-x-0 bottom-6 z-30">
-        <div className="mx-auto flex w-full max-w-5xl justify-end px-4 md:px-6">
-          <Link
-            href="/chat"
-            className="pointer-events-auto flex items-center gap-2 rounded-full bg-primary-500 px-4 py-3 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-105"
-            aria-label="Open FAAN Assist chat"
-          >
-            <MessageCircle className="h-5 w-5" />
-            Chat
-          </Link>
         </div>
       </div>
     </div>

@@ -12,6 +12,7 @@ interface CallUsProps {
 
 const TOLL_FREE_NUMBER_2 = "080 0000 3226";
 const TOLL_FREE_NUMBER_3 = "02013303226";
+const CALL_CENTER_EMAIL = "customerservice@faan.gov.ng";
 
 
 
@@ -93,9 +94,12 @@ export function CallUs({ onBack }: CallUsProps) {
           </Card>
         </div>
 
-       
-
-        
+        <a href={`mailto:${CALL_CENTER_EMAIL}`} className="block">
+          <p className="text-xs text-center text-blue-200">
+            Or email{" "}
+            <span className="font-semibold text-white">{CALL_CENTER_EMAIL}</span>
+          </p>
+        </a>
       </div>
     </div>
         )
@@ -175,9 +179,12 @@ export function CallUs({ onBack }: CallUsProps) {
           </Card>
         </div>
 
-       
-
-        
+        <a href={`mailto:${CALL_CENTER_EMAIL}`} className="block">
+          <p className="text-xs text-center text-muted-foreground">
+            Or email{" "}
+            <span className="font-semibold text-primary-500">{CALL_CENTER_EMAIL}</span>
+          </p>
+        </a>
       </Card>
     </div>
   );
