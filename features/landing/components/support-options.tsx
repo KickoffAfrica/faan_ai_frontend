@@ -1,11 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Card } from "@/components/ui/card";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
   MapPin,
-  MessageCircle,
   Phone,
   HelpCircle,
   ChevronRight,
@@ -113,7 +113,13 @@ export function SupportOptions({
                 onClick={onChatWithUs}
               >
                 <div className="shrink-0 p-2.5 rounded-md bg-secondary-50 w-fit mb-3">
-                  <MessageCircle className="h-5 w-5 text-secondary-500" />
+                  <Image
+                    src="/whatsapp-icon.svg"
+                    alt="WhatsApp"
+                    width={20}
+                    height={20}
+                    className="h-5 w-5"
+                  />
                 </div>
                 <h3 className="font-semibold text-base text-primary-500 dark:text-foreground">
                   Chat With Us
@@ -202,7 +208,13 @@ export function SupportOptions({
               onClick={onChatWithUs}
             >
               <div className="shrink-0 p-2.5 rounded-md bg-secondary-50 w-fit mb-3">
-                <MessageCircle className="h-5 w-5 text-secondary-500" />
+                <Image
+                  src="/whatsapp-icon.svg"
+                  alt="WhatsApp"
+                  width={20}
+                  height={20}
+                  className="h-5 w-5"
+                />
               </div>
               <h3 className="font-semibold text-base text-primary-500 dark:text-foreground">
                 Chat With Us
