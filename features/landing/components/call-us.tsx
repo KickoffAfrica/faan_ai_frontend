@@ -10,8 +10,9 @@ interface CallUsProps {
 }
 
 
-const TOLL_FREE_NUMBER_2 = "080 0000 3226";
-const TOLL_FREE_NUMBER_3 = "02013303226";
+const TOLL_FREE_DISPLAY = "0800 00 1 FAAN";
+const TOLL_FREE_TEL = "08000013226";
+const PAY_AS_YOU_GO_NUMBER = "02017000049";
 const CALL_CENTER_EMAIL = "customerservice@faan.gov.ng";
 
 
@@ -67,19 +68,22 @@ export function CallUs({ onBack }: CallUsProps) {
                 <p className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
                   TOLL FREE
                 </p>
-                <a href={`tel:${TOLL_FREE_NUMBER_2}`} className="block">
+                <a href={`tel:${TOLL_FREE_TEL}`} className="block text-center">
 
                 <p className="text-2xl md:text-3xl font-bold text-primary-950 dark:text-foreground">
-                  {TOLL_FREE_NUMBER_2}
+                  {TOLL_FREE_DISPLAY}
+                </p>
+                <p className="text-sm text-muted-foreground mt-1 text-center">
+                  (0800 0013226)
                 </p>
                 </a>
                 <p className="text-xs uppercase tracking-wider text-muted-foreground mb-2 mt-2">
                  PAY AS YOU GO 
                 </p>
-                <a href={`tel:${TOLL_FREE_NUMBER_3}`} className="block">
+                <a href={`tel:${PAY_AS_YOU_GO_NUMBER}`} className="block">
 
                 <p className="text-2xl md:text-3xl font-bold text-primary-950 dark:text-foreground">
-                  {TOLL_FREE_NUMBER_3}
+                  {PAY_AS_YOU_GO_NUMBER}
                 </p>
                 </a>
                 
@@ -152,19 +156,22 @@ export function CallUs({ onBack }: CallUsProps) {
                 <p className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
                   TOLL FREE
                 </p>
-                <a href={`tel:${TOLL_FREE_NUMBER_2}`} className="block">
+                <a href={`tel:${TOLL_FREE_TEL}`} className="block text-center">
 
                 <p className="text-2xl md:text-3xl font-bold text-primary-950 dark:text-foreground">
-                  {TOLL_FREE_NUMBER_2}
+                  {TOLL_FREE_DISPLAY}
+                </p>
+                <p className="text-sm text-muted-foreground mt-1 text-center">
+                  (0800 0013226)
                 </p>
                 </a>
                 <p className="text-xs uppercase tracking-wider text-muted-foreground mb-2 mt-2">
                  PAY AS YOU GO 
                 </p>
-                <a href={`tel:${TOLL_FREE_NUMBER_3}`} className="block">
+                <a href={`tel:${PAY_AS_YOU_GO_NUMBER}`} className="block">
 
                 <p className="text-2xl md:text-3xl font-bold text-primary-950 dark:text-foreground">
-                  {TOLL_FREE_NUMBER_3}
+                  {PAY_AS_YOU_GO_NUMBER}
                 </p>
                 </a>
                 

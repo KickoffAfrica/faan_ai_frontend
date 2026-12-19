@@ -28,7 +28,7 @@ export const faqs: FAQ[] = [
   {
     id: "call-for-support",
     question: "How can I call FAAN for immediate support?",
-    answer: "Click Call Us on the landing page to view the direct customer support phone number for your selected airport.",
+    answer: "Click Call Us on the landing page to reach the FAAN call centre on 0800 00 1 FAAN (0800 0013226) or 02017000049. You can also email customerservice@faan.gov.ng.",
   },
   {
     id: "issues-we-help-with",
